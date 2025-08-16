@@ -1,27 +1,31 @@
-# Day 5 - Collaborative Filtering Movie Recommendation System
+# Text Sentiment Analysis
 
-## 📌 Overview
-This project implements a **Collaborative Filtering Recommendation System** using the **MovieLens 100K dataset**.  
-Unlike content-based filtering (Day 4), collaborative filtering recommends movies based on **user behavior & ratings**.
+A simple sentiment analysis project that classifies text into **positive** or **negative** sentiment using **Logistic Regression** and **Naive Bayes**.
 
-## 📂 Dataset
-- **Source:** [MovieLens Dataset](https://grouplens.org/datasets/movielens/latest/)  
-- **Files Used:**
-  - `movies.csv` → movieId, title, genres
-  - `ratings.csv` → userId, movieId, rating, timestamp
+## 📌 Features
+- Preprocesses and cleans text data
+- Trains and evaluates **Logistic Regression** & **Naive Bayes**
+- Generates evaluation metrics (precision, recall, F1-score, accuracy)
+- Saves model comparison results (`model_comparison.csv`)
+- Saves visualizations in the `images/` folder
+- Allows quick predictions for custom text input
 
-## ⚙️ Features
-- Collaborative Filtering using **Cosine Similarity**
-- Top-rated movies visualization
-- Easy recommendation function
+## 📊 Results
+| Model                | Accuracy |
+|----------------------|----------|
+| Logistic Regression  | 0.7905   |
+| Naive Bayes          | 0.7691   |
 
-## 🛠️ Tech Stack
-- Python
-- Pandas, NumPy
-- Scikit-learn
-- Matplotlib, Seaborn
+✅ **Best Model:** Logistic Regression
 
-## 🚀 How to Run
-1. Clone this repository:
+## 📂 Project Structure
+├── images/ # Plots and graphs
+├── model_comparison.csv # Model comparison results
+├── sentiment_analysis.py # Main code
+└── README.md # Project description
+
+
+## 🚀 Usage
+1. Clone this repo:
    ```bash
-   git clone https://github.com/Akhtar-Abas/Day5_Collaborative_Recommendation_System.git
+   git clone https://github.com/Akhtar-Abas/text-sentiment-analysis.git
